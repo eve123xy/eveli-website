@@ -1275,3 +1275,7 @@ body {
 @media (hover: hover) { .pub__poster:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); } }
 .pub__poster:active { transform: translateY(0); }
 .pub__poster::after { content: none !important; }
+
+/* Burst sticker: room for the charity line */
+.sticker--burst { width: 138px; height: 138px; }
+.sticker--burst .sticker__sub { margin-top: 3px; font-size: .62rem; letter-spacing: .08em; }
