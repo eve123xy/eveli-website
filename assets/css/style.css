@@ -1264,3 +1264,14 @@ body {
 .pixelhero__line + .pixelhero__line { color: var(--cream-ink); }
 .lightbox__cap { color: #fff; }
 .carousel__arrow[disabled] { opacity: .5; }
+
+/* Poster thumbnail in the publication card */
+.pub__poster {
+  display: block; margin-top: 14px; padding: 8px; border-radius: 12px;
+  background: #fdf8ee; border: 1.5px solid var(--line); box-shadow: var(--shadow-1);
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+.pub__poster img { display: block; width: 100%; height: auto; border-radius: 6px; }
+@media (hover: hover) { .pub__poster:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); } }
+.pub__poster:active { transform: translateY(0); }
+.pub__poster::after { content: none !important; }
