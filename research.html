@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Xinyi Li</title>
+  <meta name="description" content="Research projects by Xinyi Li: energy-efficient AI, computer vision, medical imaging, robot learning and applied machine learning.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236e1f35'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='white'%3EXL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">Xinyi Li</a>
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="publications.html">Publications</a></li>
+          <li><a class="nav__link" href="research.html" aria-current="page">Research</a></li>
+          <li><a class="nav__link" href="life.html">Life</a></li>
+          <li class="nav__contact"><a class="btn btn--primary" href="mailto:xl5874@nyu.edu">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+
+      <!-- Energy-efficient AI -->
+      <section class="section" id="energy" data-pill="Energy" aria-labelledby="energy-title">
+        <div class="section__head">
+          <span class="section__eyebrow">Research / 01</span>
+          <h1 id="energy-title" style="font-size:clamp(1.6rem,2.6vw,2.1rem)">Energy-Efficient AI Systems</h1>
+          <p class="section__lede">How much power does a model really draw, and where can arithmetic be cheaper without losing what matters?</p>
+        </div>
+        <div class="section__body projects">
+          <article class="card project" id="proj-powertrace">
+            <div class="project__media" aria-hidden="true">
+              <svg viewBox="0 0 400 260"><g stroke="#ead2da" stroke-width="1"><path d="M40 210H370M40 160H370M40 110H370M40 60H370"/></g><path d="M40 200 L70 190 L90 120 L110 128 L130 80 L150 96 L170 70 L190 140 L210 150 L230 92 L250 100 L270 60 L290 130 L310 140 L330 110 L370 118" fill="none" stroke="#b8436a" stroke-width="4" stroke-linejoin="round"/><path d="M40 200 L70 190 L90 120 L110 128 L130 80 L150 96 L170 70 L190 140 L210 150 L230 92 L250 100 L270 60 L290 130 L310 140 L330 110 L370 118 V210 H40Z" fill="#b8436a" opacity=".12"/><rect x="290" y="22" width="80" height="30" rx="6" fill="#1a1d26"/><text x="330" y="42" fill="#59e3ff" font-family="monospace" font-size="13" text-anchor="middle">GPU W</text></svg>
+            </div>
+            <div class="project__text">
+              <div class="project__meta">NYU Power Analysis Lab | Prof. Wenqi Cui | 2026 – now</div>
+              <h3>LLM-PowerTrace: power and energy of AI workloads</h3>
+              <p class="prose">A dataset that characterizes the power and energy of LLM inference and training, built so other researchers can compare models and hardware directly.</p>
+              <ol class="numbered">
+                <li>Benchmarked 8+ model families on 4 GPU types.</li>
+                <li>Identified quantization and architecture choices that substantially improve energy efficiency.</li>
+                <li>Built a public data-visualization website (to be open-sourced) and presented the work as a poster.</li>
+              </ol>
+              <div class="project__links">
+                <a class="btn btn--sm" href="publications.html#pub-powertrace">Paper (ICLR 2027, under review)</a>
+                <a class="btn btn--sm" href="publications.html#pub-poster">Poster</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project project--rev" id="proj-carry">
+            <div class="project__media" aria-hidden="true">
+              <svg viewBox="0 0 400 260"><g font-family="monospace" font-size="16" text-anchor="middle" fill="#fff"><rect x="40" y="100" width="64" height="60" rx="10" fill="#8a3a5c"/><text x="72" y="136">+</text><rect x="128" y="100" width="64" height="60" rx="10" fill="#8a3a5c"/><text x="160" y="136">+</text><rect x="216" y="100" width="64" height="60" rx="10" fill="#8a3a5c" opacity=".55"/><text x="248" y="136">~</text><rect x="304" y="100" width="64" height="60" rx="10" fill="#8a3a5c" opacity=".55"/><text x="336" y="136">~</text></g><g stroke="#1a1d26" stroke-width="2.5" fill="none" marker-end="url(#ar)"><path d="M104 130 H124"/><path d="M192 130 H212"/><path d="M280 130 H300" stroke-dasharray="4 4"/></g><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a1d26"/></marker></defs><text x="200" y="210" font-family="monospace" font-size="14" text-anchor="middle" fill="#2b1d1a">carry in = carry out</text></svg>
+            </div>
+            <div class="project__text">
+              <div class="project__meta">Theory | with Rei Li and Ivy Li</div>
+              <h3>Carry conservation in approximate accumulators</h3>
+              <p class="prose">Approximate accumulators trade exact addition for cheaper hardware. This paper studies them through carry conservation, shows an equivalence between such accumulators and quantizers, and derives an entropy bound.</p>
+              <div class="project__links">
+                <a class="btn btn--sm" href="publications.html#pub-carry">Paper (Integration, the VLSI Journal, accepted)</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Vision -->
+      <section class="section section--flip" id="vision" data-pill="Vision" aria-labelledby="vision-title">
+        <div class="section__head">
+          <span class="section__eyebrow">Research / 02</span>
+          <h2 id="vision-title">3D Computer Vision</h2>
+          <p class="section__lede">What large 3D vision models miss, and how to fix it without retraining.</p>
+        </div>
+        <div class="section__body projects">
+
+          <article class="card project" id="proj-rolling">
+            <div class="project__media" aria-hidden="true">
+              <svg viewBox="0 0 400 260"><g fill="#b8436a"><rect x="70" y="50" width="120" height="14" rx="3" opacity=".95"/><rect x="78" y="70" width="120" height="14" rx="3" opacity=".85"/><rect x="86" y="90" width="120" height="14" rx="3" opacity=".75"/><rect x="94" y="110" width="120" height="14" rx="3" opacity=".65"/><rect x="102" y="130" width="120" height="14" rx="3" opacity=".55"/><rect x="110" y="150" width="120" height="14" rx="3" opacity=".45"/><rect x="118" y="170" width="120" height="14" rx="3" opacity=".35"/><rect x="126" y="190" width="120" height="14" rx="3" opacity=".25"/></g><g fill="#1d7a4c"><rect x="270" y="50" width="70" height="154" rx="6" opacity=".85"/></g><text x="200" y="236" font-family="monospace" font-size="13" text-anchor="middle" fill="#2b1d1a">row time t0 ... t7  -&gt;  unrolled</text></svg>
+            </div>
+            <div class="project__text">
+              <div class="project__meta">3D vision | with Rei Li and Zichuan Zhan</div>
+              <h3>3D foundation models are blind to time</h3>
+              <p class="prose">Rolling-shutter cameras capture each image row at a slightly different moment, but 3D foundation models treat a frame as one instant. This work proposes a training-free way for such models to unroll rolling-shutter distortion on their own.</p>
+              <div class="project__links">
+                <a class="btn btn--sm" href="publications.html#pub-rolling">Paper (Image and Vision Computing, under review)</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Medical -->
+      <section class="section" id="medical" data-pill="Medical" aria-labelledby="medical-title">
+        <div class="section__head">
+          <span class="section__eyebrow">Research / 03</span>
+          <h2 id="medical-title">Medical Image Segmentation</h2>
+          <p class="section__lede">Models that keep working on new hospitals, new scanners and new patients.</p>
+        </div>
+        <div class="section__body projects">
+          <article class="card project" id="proj-twin">
+            <div class="project__media" aria-hidden="true">
+              <svg viewBox="0 0 400 260"><ellipse cx="80" cy="130" rx="46" ry="60" fill="#c8e6d4"/><path d="M60 110 q20 -30 40 0 q10 30 -20 40 q-30 -10 -20 -40z" fill="#1d7a4c" opacity=".7"/><g fill="#fff" stroke="#1d7a4c" stroke-width="2.5"><rect x="170" y="56" width="80" height="50" rx="10"/><rect x="170" y="154" width="80" height="50" rx="10"/></g><g font-family="monospace" font-size="13" text-anchor="middle" fill="#1d7a4c"><text x="210" y="86">student A</text><text x="210" y="184">student B</text></g><circle cx="320" cy="130" r="34" fill="#1d7a4c"/><text x="320" y="135" font-family="monospace" font-size="13" text-anchor="middle" fill="#fff">agree</text><g stroke="#1a1d26" stroke-width="2" fill="none"><path d="M126 120 L168 84"/><path d="M126 140 L168 176"/><path d="M250 84 L290 116"/><path d="M250 176 L290 144"/></g></svg>
+            </div>
+            <div class="project__text">
+              <div class="project__meta">NYU AI&amp;R Lab | Prof. Yi Fang | 2025 – now</div>
+              <h3>Consensus-guided twin-student adaptation</h3>
+              <p class="prose">Unsupervised domain adaptation for segmentation across heterogeneous ultrasound datasets: two student networks learn from target data where they agree, so the model can adapt to new patients without target labels.</p>
+              <p class="list-one">Capacity-matched design (same network count, training budget and inference rule) to separate the effect of teacher agreement from added capacity.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Robotics -->
+      <section class="section section--flip" id="robotics" data-pill="Robotics" aria-labelledby="robotics-title">
+        <div class="section__head">
+          <span class="section__eyebrow">Research / 04</span>
+          <h2 id="robotics-title">Robot Learning</h2>
+          <p class="section__lede">Policies that turn vision and language into robot actions, tested on real hardware.</p>
+        </div>
+        <div class="section__body projects">
+
+          <article class="card project project--rev" id="proj-vla">
+            <div class="project__media" aria-hidden="true">
+              <svg viewBox="0 0 400 260"><g font-family="monospace" font-size="13" text-anchor="middle"><rect x="130" y="30" width="140" height="44" rx="10" fill="#b8436a"/><text x="200" y="57" fill="#fff">VLM planner</text><rect x="130" y="108" width="140" height="44" rx="10" fill="#d9708f"/><text x="200" y="135" fill="#fff">VLA policy</text></g><g stroke="#1a1d26" stroke-width="2.5"><path d="M200 74 V104"/><path d="M200 152 V178"/></g><g stroke="#1a1d26" stroke-width="10" stroke-linecap="round" fill="none"><path d="M150 230 L190 190 L240 205"/></g><circle cx="190" cy="190" r="9" fill="#d97a5b"/><rect x="236" y="196" width="26" height="18" rx="4" fill="#d97a5b"/></svg>
+            </div>
+            <div class="project__text">
+              <div class="project__meta">NYU AI&amp;R Lab and NYU Mechatronic Systems Lab | 2025</div>
+              <h3>Hierarchical VLA policies and real-robot data</h3>
+              <p class="prose">A hierarchy that pairs a high-level vision-language model for long-horizon task decomposition with a low-level vision-language-action policy adapted through in-context demonstrations.</p>
+              <ol class="numbered">
+                <li>Collected real-robot data to fine-tune and deploy task-specific policies on physical hardware.</li>
+                <li>In Prof. Rui Li's lab, collected and annotated sensor, robot-arm and visual data and wrote scripts that made collection repeatable.</li>
+              </ol>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Applied ML and cognitive science -->
+      <section class="section" id="applied" data-pill="Applied ML" aria-labelledby="applied-title">
+        <div class="section__head">
+          <span class="section__eyebrow">Research / 05</span>
+          <h2 id="applied-title">Applied ML and Perception</h2>
+          <p class="section__lede">Forecasting, tooling for teaching, and computational models of human vision.</p>
+        </div>
+        <div class="section__body projects">
+          <article class="card project" id="proj-seca">
+            <div class="project__media" aria-hidden="true">
+              <svg viewBox="0 0 400 260"><g stroke="#2b1d1a" stroke-width="2"><path d="M70 70V150M110 90V170M150 60V130M190 100V190M230 80V150M270 110V200"/></g><g><rect x="62" y="90" width="16" height="40" fill="#1d7a4c"/><rect x="102" y="110" width="16" height="40" fill="#c8324a"/><rect x="142" y="75" width="16" height="40" fill="#1d7a4c"/><rect x="182" y="120" width="16" height="50" fill="#c8324a"/><rect x="222" y="95" width="16" height="40" fill="#1d7a4c"/><rect x="262" y="130" width="16" height="50" fill="#c8324a"/></g><path d="M278 150 Q310 120 340 100" stroke="#b8436a" stroke-width="3" stroke-dasharray="6 6" fill="none"/><circle cx="340" cy="100" r="6" fill="#b8436a"/></svg>
+            </div>
+            <div class="project__text">
+              <div class="project__meta">Independent | 2025</div>
+              <h3>Transformer model for market information prediction</h3>
+              <p class="prose">A Transformer-based model for predicting market information, published at SECA 2025 in the ACM proceedings. It grew out of forecasting work during my internships at Tencent and Alibaba.com.</p>
+              <div class="project__links">
+                <a class="btn btn--sm" href="publications.html#pub-seca">Paper (SECA 2025, accepted)</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project project--rev" id="proj-ml2">
+            <div class="project__media" aria-hidden="true">
+              <svg viewBox="0 0 400 260"><g fill="#fff" stroke="#8a3a5c" stroke-width="2"><rect x="40" y="60" width="70" height="90" rx="6"/><rect x="52" y="72" width="70" height="90" rx="6"/><rect x="64" y="84" width="70" height="90" rx="6"/></g><g stroke="#ead2da" stroke-width="3"><path d="M76 104H122M76 118H122M76 132H110"/></g><rect x="170" y="100" width="80" height="54" rx="12" fill="#8a3a5c"/><text x="210" y="132" font-family="monospace" font-size="14" text-anchor="middle" fill="#fff">LLM</text><g stroke="#1a1d26" stroke-width="2.5"><path d="M140 127H166"/><path d="M250 127H280"/></g><rect x="284" y="96" width="76" height="62" rx="10" fill="#1d7a4c"/><text x="322" y="133" font-family="monospace" font-size="15" text-anchor="middle" fill="#fff">&lt; 10 min</text></svg>
+            </div>
+            <div class="project__text">
+              <div class="project__meta">NYU ML<sup>2</sup> | 2026 – now</div>
+              <h3>LLM pipeline for peer-feedback evaluation</h3>
+              <p class="prose">An LLM-based pipeline that scores peer feedback and flags cases that need an instructor, with prompt engineering, model fallback strategies, result parsing and parallel execution.</p>
+              <p class="list-one">Cut faculty review time from several days to under 10 minutes while making scoring more consistent.</p>
+            </div>
+          </article>
+
+          <article class="card project" id="proj-carrasco">
+            <div class="project__media" aria-hidden="true">
+              <svg viewBox="0 0 400 260"><defs><pattern id="gab" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="6" height="12" fill="#1a1d26"/></pattern><radialGradient id="fade"><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fbf1ee"/></radialGradient></defs><circle cx="120" cy="130" r="56" fill="url(#pattern-none)"/><circle cx="120" cy="130" r="56" fill="url(#gab)" opacity=".7"/><circle cx="120" cy="130" r="58" fill="url(#fade)"/><circle cx="290" cy="130" r="56" fill="url(#gab)" opacity=".35"/><circle cx="290" cy="130" r="58" fill="url(#fade)"/><path d="M196 130h18M205 121v18" stroke="#c8324a" stroke-width="3"/></svg>
+            </div>
+            <div class="project__text">
+              <div class="project__meta">Carrasco Lab, NYU Psychology | Prof. Marisa Carrasco | 2025 – now</div>
+              <h3>Visual perception and attention</h3>
+              <p class="prose">Support for computational modeling of how attention shapes what we see: organizing and preprocessing raw experimental data, running modeling scripts, generating visualizations and helping evaluate preliminary model outputs.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>&copy; <span id="year">2026</span> Xinyi Li</span>
+      <span>Hand-built with HTML, CSS and JavaScript. Hosted on GitHub Pages.</span>
+    </div>
+  </footer>
+
+  <nav class="pillnav" aria-label="Sections on this page"><div class="pillnav__track"></div></nav>
+</body>
+</html>

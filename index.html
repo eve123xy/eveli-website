@@ -1,59 +1,349 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" class="no-js">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Eve Li</title>
-<meta name="description" content="Eve Li — Mathematics & CS, NYU. Research in machine learning and data science, and a life full of handmade squishies, music, and sport." />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xinyi Li | Mathematics at NYU</title>
+  <meta name="description" content="Xinyi Li is a mathematics student at New York University working on efficient AI systems, computer vision, medical imaging and robot learning.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236e1f35'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='white'%3EXL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-nav">
-  <div class="wrap">
-    <div class="brand">Eve <span>Li</span></div>
-    <nav>
-      <a href="interest.html">Interest</a>
-      <a href="academic.html">Academic</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <section class="hero wrap">
-    <img class="avatar" src="assets/profile/profile.jpg" alt="Eve Li" />
-    <h1>Hi, I'm Eve 👋</h1>
-    <p class="tagline">
-      Math major, CS minor at NYU — researching machine learning &amp; data science by day,
-      squeezing handmade squishies and chasing a tennis ball by night.
-    </p>
-    <div class="diamond-rule">✦ ✦</div>
-
-    <div class="portal-cards">
-      <a class="portal-card" href="interest.html" style="text-decoration:none;">
-        <div class="icon">🍰</div>
-        <h2>Interest</h2>
-        <p>Handmade squishies, music, sports, and my golden retriever puppy.</p>
-        <span class="btn">Explore →</span>
-      </a>
-      <a class="portal-card" href="academic.html" style="text-decoration:none;">
-        <div class="icon">📐</div>
-        <h2>Academic</h2>
-        <p>Education, research experience, and publications.</p>
-        <span class="btn">Explore →</span>
-      </a>
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">Xinyi Li</a>
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li><a class="nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="publications.html">Publications</a></li>
+          <li><a class="nav__link" href="research.html">Research</a></li>
+          <li><a class="nav__link" href="life.html">Life</a></li>
+          <li class="nav__contact"><a class="btn btn--primary" href="mailto:xl5874@nyu.edu">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  </section>
-</main>
+  </header>
 
-<footer>
-  <div class="wrap">
-    <p>Eve Li · New York University · <a href="mailto:xl5874@nyu.edu">xl5874@nyu.edu</a></p>
-  </div>
-</footer>
+  <main id="main">
+    <div class="container">
 
+      <!-- Screens 1 to 3 share one sticky stage for the chip relay -->
+      <div class="relay">
+        <div class="relay__rail" aria-hidden="true">
+        <div class="relay__stage">
+          <div class="relay__grid">
+            <div class="relay__anchor">
+              <div class="relay__chip">
+                <svg viewBox="0 0 240 260" role="presentation" focusable="false">
+                  <defs>
+                    <linearGradient id="caseGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#fbf2df"/>
+                      <stop offset="1" stop-color="#ead8b6"/>
+                    </linearGradient>
+                    <radialGradient id="crtGrad" cx=".5" cy=".45" r=".7">
+                      <stop offset="0" stop-color="#2f5a43"/>
+                      <stop offset="1" stop-color="#14261b"/>
+                    </radialGradient>
+                  </defs>
+                  <!-- case -->
+                  <rect x="38" y="14" width="164" height="178" rx="20" fill="url(#caseGrad)" stroke="#7a1e2c" stroke-width="3"/>
+                  <rect x="46" y="22" width="148" height="162" rx="14" fill="none" stroke="#7a1e2c" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="4 4"/>
+                  <!-- screen -->
+                  <rect x="58" y="34" width="124" height="98" rx="12" fill="#dcc6a0"/>
+                  <rect x="66" y="42" width="108" height="82" rx="8" fill="url(#crtGrad)"/>
+                  <!-- tiny neural network on the CRT -->
+                  <g stroke="#b7e3a0" stroke-opacity=".55" stroke-width="1.2">
+                    <path d="M86 62 L120 56 M86 62 L120 76 M86 62 L120 96 M86 83 L120 56 M86 83 L120 76 M86 83 L120 96 M86 104 L120 56 M86 104 L120 76 M86 104 L120 96"/>
+                    <path d="M120 56 L154 70 M120 76 L154 70 M120 96 L154 70 M120 56 L154 90 M120 76 L154 90 M120 96 L154 90"/>
+                  </g>
+                  <g fill="#f2c3cc">
+                    <rect x="82" y="58" width="8" height="8"/><rect x="82" y="79" width="8" height="8"/><rect x="82" y="100" width="8" height="8"/>
+                  </g>
+                  <g fill="#b7e3a0">
+                    <rect x="116" y="52" width="8" height="8"/><rect x="116" y="72" width="8" height="8"/><rect x="116" y="92" width="8" height="8"/>
+                  </g>
+                  <g fill="#ffd9a8">
+                    <rect x="150" y="66" width="8" height="8"/><rect x="150" y="86" width="8" height="8"/>
+                  </g>
+                  <rect x="72" y="113" width="7" height="3" fill="#b7e3a0"/>
+                  <rect x="82" y="111" width="5" height="6" fill="#b7e3a0" opacity=".85"/>
+                  <!-- glare -->
+                  <path d="M70 48 q10 -4 26 -2" stroke="#ffffff" stroke-opacity=".25" stroke-width="3" fill="none" stroke-linecap="round"/>
+                  <!-- front details -->
+                  <circle cx="68" cy="160" r="7" fill="#b3283a"/>
+                  <path d="M68 153 q4 -8 10 -9" stroke="#3f7a4f" stroke-width="2" fill="none" stroke-linecap="round"/>
+                  <rect x="118" y="152" width="62" height="8" rx="4" fill="#7a1e2c"/>
+                  <rect x="146" y="166" width="34" height="4" rx="2" fill="#7a1e2c" opacity=".35"/>
+                  <!-- stand and keyboard -->
+                  <path d="M92 192 H148 L156 206 H84 Z" fill="#dcc6a0" stroke="#7a1e2c" stroke-width="2.5" stroke-linejoin="round"/>
+                  <rect x="26" y="212" width="188" height="36" rx="9" fill="url(#caseGrad)" stroke="#7a1e2c" stroke-width="3"/>
+                  <g fill="#7a1e2c" opacity=".75">
+                    <rect x="38" y="221" width="12" height="7" rx="2"/><rect x="54" y="221" width="12" height="7" rx="2"/><rect x="70" y="221" width="12" height="7" rx="2"/><rect x="86" y="221" width="12" height="7" rx="2"/><rect x="102" y="221" width="12" height="7" rx="2"/><rect x="118" y="221" width="12" height="7" rx="2"/><rect x="134" y="221" width="12" height="7" rx="2"/><rect x="150" y="221" width="12" height="7" rx="2"/><rect x="166" y="221" width="12" height="7" rx="2"/><rect x="182" y="221" width="20" height="7" rx="2"/>
+                    <rect x="38" y="232" width="20" height="7" rx="2"/><rect x="62" y="232" width="116" height="7" rx="2" fill="#b3283a"/><rect x="182" y="232" width="20" height="7" rx="2"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        </div>
+
+        <!-- 1. Hero -->
+        <section class="section hero" id="intro" data-pill="Intro" aria-labelledby="intro-title">
+          <div class="hero__text">
+            <div class="hero__id">
+              <img class="hero__avatar" src="assets/img/portrait.webp" width="943" height="1200" alt="Portrait of Xinyi Li" loading="lazy">
+            </div>
+            <h1 id="intro-title">Xinyi Li</h1>
+            <p class="hero__role">Mathematics student at New York University, minor in Computer Science. I study how to make AI systems more efficient, more reliable and easier to measure.</p>
+            <div class="prose hero__bio">
+              <p>I work across LLM systems, computer vision, medical imaging and robot learning. In the <a href="research.html#energy">NYU Power Analysis Lab</a> I benchmark the power and energy of LLM inference; in the <a href="research.html#robotics">NYU AI&amp;R Lab</a> I work on domain adaptation for medical image segmentation and on vision-language-action policies for robots.</p>
+              <p>Before NYU I studied at the University of Rochester, and I have interned in data science at Tencent and Alibaba.com.</p>
+            </div>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="publications.html">Publications</a>
+              <a class="btn" href="research.html">Research projects</a>
+              <a class="btn btn--ghost" href="mailto:xl5874@nyu.edu">xl5874@nyu.edu</a>
+            </div>
+            <ul class="hero__facts">
+              <li>New York, NY</li>
+            </ul>
+          </div>
+          <div class="hero__slot quilt" aria-hidden="true">
+            <i><svg viewBox="0 0 32 32"><path d="M9 7 H23 M9 7 L17 16 L9 25 H23" fill="none" stroke="#7a1e2c" stroke-width="3" stroke-linejoin="round" stroke-linecap="square"/></svg></i>
+            <i></i>
+            <i><svg viewBox="0 0 32 32"><g stroke="#7a1e2c" stroke-width="1.3" opacity=".6"><path d="M7 9 L16 7 M7 9 L16 16 M7 9 L16 25 M7 23 L16 7 M7 23 L16 16 M7 23 L16 25 M16 7 L25 16 M16 16 L25 16 M16 25 L25 16"/></g><g fill="#b3283a"><circle cx="7" cy="9" r="2.6"/><circle cx="7" cy="23" r="2.6"/></g><g fill="#3f7a4f"><circle cx="16" cy="7" r="2.6"/><circle cx="16" cy="16" r="2.6"/><circle cx="16" cy="25" r="2.6"/></g><circle cx="25" cy="16" r="2.6" fill="#d8b257"/></svg></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <i><svg viewBox="0 0 32 32"><path d="M9 5 V25 L13 21 L16 28 L19 27 L16 20 H22 Z" fill="#fdf8ee" stroke="#7a1e2c" stroke-width="2" stroke-linejoin="miter"/></svg></i>
+            <i></i>
+            <i><svg viewBox="0 0 32 32"><path d="M9 6 H6 V26 H9 M23 6 H26 V26 H23" fill="none" stroke="#7a1e2c" stroke-width="2.5"/><g fill="#b3283a"><rect x="11" y="10" width="3" height="3"/><rect x="18" y="10" width="3" height="3"/><rect x="11" y="19" width="3" height="3"/><rect x="18" y="19" width="3" height="3"/></g></svg></i>
+          </div>
+        </section>
+
+        <!-- 2. Research Interests (chip moves to the left) -->
+        <section class="section" id="interests" data-pill="Interests" aria-labelledby="interests-title">
+          <div class="section__head" data-relay-slot="2">
+            <span class="section__eyebrow">01 / Focus</span>
+            <h2 id="interests-title">Research Interests</h2>
+            <p class="section__lede">Mathematical tools for questions in modern machine learning.</p>
+          </div>
+          <div class="section__body">
+            <ul class="interest-list">
+              <li class="card interest">
+                <span class="interest__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 L5 13 H11 L10 22 L19 10 H13 Z"/></svg></span>
+                <div>
+                  <h3>Energy-efficient AI systems</h3>
+                  <p>Measuring the power and energy cost of LLM inference across models, GPUs and quantization settings, and the arithmetic behind approximate hardware.</p>
+                </div>
+              </li>
+              <li class="card interest">
+                <span class="interest__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12 C5 6 9 4 12 4 C15 4 19 6 22 12 C19 18 15 20 12 20 C9 20 5 18 2 12 Z"/><circle cx="12" cy="12" r="3.5"/></svg></span>
+                <div>
+                  <h3>3D computer vision</h3>
+                  <p>How 3D foundation models handle time and rolling-shutter effects, and how to correct them without retraining.</p>
+                </div>
+              </li>
+              <li class="card interest">
+                <span class="interest__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8 V16 M8 12 H16"/></svg></span>
+                <div>
+                  <h3>Medical image segmentation</h3>
+                  <p>Unsupervised domain adaptation that generalizes across heterogeneous ultrasound datasets without target annotations.</p>
+                </div>
+              </li>
+              <li class="card interest">
+                <span class="interest__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 21 H14 M7 21 V16 L11 10 L17 8 M17 8 L20 5 M17 8 L20 11"/><circle cx="11" cy="10" r="1.6" fill="currentColor"/></svg></span>
+                <div>
+                  <h3>Robot learning</h3>
+                  <p>Hierarchical vision-language-action policies for manipulation, with real-robot data collection and deployment.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 3. At a Glance (chip returns to the right, rotated) -->
+        <section class="section section--flip" id="glance" data-pill="At a Glance" aria-labelledby="glance-title">
+          <div class="section__head" data-relay-slot="3">
+            <span class="section__eyebrow">02 / Numbers</span>
+            <h2 id="glance-title">At a Glance</h2>
+            <p class="section__lede">A snapshot as of December 2026.</p>
+          </div>
+          <div class="section__body">
+            <div class="stats">
+              <div class="card stat">
+                <span class="stat__num">3.96</span>
+                <span class="stat__label">GPA at NYU</span>
+                <span class="stat__note">Mathematics, Dean's List</span>
+              </div>
+              <a class="card card--link stat" href="publications.html">
+                <span class="stat__num">5</span>
+                <span class="stat__label">Papers and posters</span>
+                <span class="stat__note">Journal, conference and poster work</span>
+              </a>
+              <a class="card card--link stat" href="publications.html#pub-carry">
+                <span class="stat__num">2</span>
+                <span class="stat__label">Accepted papers</span>
+                <span class="stat__note">Integration, the VLSI Journal and SECA 2025</span>
+              </a>
+              <a class="card card--link stat" href="research.html">
+                <span class="stat__num">4</span>
+                <span class="stat__label">Research labs</span>
+                <span class="stat__note">AI&amp;R, Power Analysis, Carrasco Lab, Mechatronics</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 4. Selected Publications -->
+      <section class="section" id="papers" data-pill="Publications" aria-labelledby="papers-title">
+        <div class="section__head">
+          <span class="section__eyebrow">03 / Writing</span>
+          <h2 id="papers-title">Selected Publications</h2>
+          <p class="section__lede">* Equal contribution.</p>
+        </div>
+        <div class="section__body">
+          <div class="pub-mini">
+            <a class="card card--link" href="publications.html#pub-carry">
+              <div class="pub__top"><h3 class="pub__title">Carry Conservation in Approximate Accumulators: Quantizer Equivalence and an Entropy Bound</h3><span class="status status--accepted">Accepted</span></div>
+              <p class="pub__authors">Rei Li*, <strong>Xinyi Li*</strong>, Ivy Li</p>
+              <p class="pub__venue">Integration, the VLSI Journal</p>
+            </a>
+            <a class="card card--link" href="publications.html#pub-seca">
+              <div class="pub__top"><h3 class="pub__title">A Market Information Prediction Model Based on the Transformer Architecture</h3><span class="status status--accepted">Accepted</span></div>
+              <p class="pub__authors"><strong>Xinyi Li</strong></p>
+              <p class="pub__venue">SECA 2025, ACM proceedings</p>
+            </a>
+            <a class="card card--link" href="publications.html#pub-powertrace">
+              <div class="pub__top"><h3 class="pub__title">LLM-PowerTrace: A Dataset for Power and Energy Characterization of AI Workloads</h3><span class="status status--review">Under Review</span></div>
+              <p class="pub__authors">Jiansheng Wang*, Jaskeerat Singh*, Haochen Xu*, <strong>Xinyi Li</strong>, et al.</p>
+              <p class="pub__venue">ICLR 2027</p>
+            </a>
+          </div>
+          <p class="more-link"><a class="btn" href="publications.html">All publications</a></p>
+        </div>
+      </section>
+
+      <!-- 5. Experience -->
+      <section class="section section--flip" id="experience" data-pill="Experience" aria-labelledby="experience-title">
+        <div class="section__head">
+          <span class="section__eyebrow">04 / Path</span>
+          <h2 id="experience-title">Experience</h2>
+          <p class="section__lede">Research and industry work.</p>
+        </div>
+        <div class="section__body timeline">
+          <div class="timeline__group">
+            <h3>Education</h3>
+            <div class="role">
+              <div class="role__top"><span class="role__title">New York University, B.S. in Mathematics, Minor in Computer Science</span><span class="role__date">Expected May 2027</span></div>
+              <div class="role__org">GPA 3.96 / 4.0, Dean's List</div>
+              <p class="list-one">Coursework: Probability, Intermediate Statistical Methodology, Linear Algebra, Functions of a Complex Variable, Data Structures and Algorithms, Numerical Analysis, Applied Analysis, Mathematical Modeling.</p>
+            </div>
+            <div class="role">
+              <div class="role__top"><span class="role__title">University of Rochester</span><span class="role__date">Transferred to NYU</span></div>
+              <div class="role__org">GPA 3.83 / 4.0, Dean's List</div>
+            </div>
+          </div>
+
+          <div class="timeline__group">
+            <h3>Research</h3>
+            <div class="role">
+              <div class="role__top"><span class="role__title">Research Assistant, NYU Power Analysis Lab</span><span class="role__date">May 2026 – Present</span></div>
+              <div class="role__org">Advisor: Prof. Wenqi Cui</div>
+              <ol class="numbered">
+                <li>Benchmarked GPU power and energy efficiency of LLM inference across 8+ model families and 4 GPU types; identified quantization and architecture choices that substantially improve energy efficiency.</li>
+                <li>Built a public dataset and data-visualization website (to be open-sourced); presented as a poster showcased on the NYU website.</li>
+              </ol>
+            </div>
+            <div class="role">
+              <div class="role__top"><span class="role__title">Research Assistant, NYU AI&amp;R Lab</span><span class="role__date">Sep 2025 – Present</span></div>
+              <div class="role__org">Advisor: Prof. Yi Fang</div>
+              <ol class="numbered">
+                <li>Developed a consensus-guided twin-student method for unsupervised domain adaptation in medical image segmentation, with a capacity-matched experimental design.</li>
+                <li>Worked on vision-language-action models for robot manipulation: a hierarchical design that pairs a high-level VLM for long-horizon task decomposition with a low-level VLA policy, plus real-robot data collection, fine-tuning and deployment.</li>
+              </ol>
+            </div>
+            <div class="role">
+              <div class="role__top"><span class="role__title">Research Assistant, Carrasco Lab, NYU Department of Psychology</span><span class="role__date">Sep 2025 – Present</span></div>
+              <div class="role__org">Advisor: Prof. Marisa Carrasco</div>
+              <p class="list-one">Organized and preprocessed experimental data on visual perception and attention; ran modeling scripts, generated visualizations and helped evaluate preliminary model outputs.</p>
+            </div>
+            <div class="role">
+              <div class="role__top"><span class="role__title">Research Assistant, NYU Flexible AI-enabled Mechatronic Systems</span><span class="role__date">Sep 2025 – Dec 2025</span></div>
+              <div class="role__org">Advisor: Prof. Rui Li</div>
+              <p class="list-one">Collected, cleaned and annotated sensor, robot-arm and visual data; wrote scripts that made data collection consistent and repeatable.</p>
+            </div>
+          </div>
+
+          <div class="timeline__group">
+            <h3>Industry</h3>
+            <div class="role">
+              <div class="role__top"><span class="role__title">Data Analyst Intern, Alibaba.com</span><span class="role__date">Jun 2025 – Aug 2025</span></div>
+              <div class="role__org">Beijing</div>
+              <p class="list-one">Supported sales-trend forecasting for the electric-vehicle category and performance analysis for women's apparel using cohort metrics (GMV, retention, ROAS).</p>
+            </div>
+            <div class="role">
+              <div class="role__top"><span class="role__title">Data Science Intern, Tencent</span><span class="role__date">Jun 2024 – Aug 2024</span></div>
+              <div class="role__org">Beijing</div>
+              <ol class="numbered">
+                <li>Processed 500,000+ sales transactions with Python and SQL to find patterns in product demand, regional sales and inventory turnover.</li>
+                <li>Contributed to an inventory optimization model that adjusts stock levels from demand predictions.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Skills -->
+      <section class="section" id="skills" data-pill="Skills" aria-labelledby="skills-title">
+        <div class="section__head">
+          <span class="section__eyebrow">05 / Toolbox</span>
+          <h2 id="skills-title">Skills</h2>
+          <p class="section__lede">What I use day to day.</p>
+        </div>
+        <div class="section__body skills">
+          <div>
+            <h3>Programming and tools</h3>
+            <ul class="chips">
+              <li class="chip">Python</li><li class="chip">SQL</li><li class="chip">MATLAB</li><li class="chip">SPSS</li><li class="chip">Excel</li><li class="chip">HTML / CSS / JavaScript</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Machine learning and data</h3>
+            <ul class="chips">
+              <li class="chip">Machine learning</li><li class="chip">Computer vision</li><li class="chip">Robotics</li><li class="chip">LLM pipelines and prompt engineering</li><li class="chip">GPU power benchmarking</li><li class="chip">Forecasting</li><li class="chip">Data visualization</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Mathematics</h3>
+            <ul class="chips">
+              <li class="chip">Probability</li><li class="chip">Statistics</li><li class="chip">Linear algebra</li><li class="chip">Numerical analysis</li><li class="chip">Complex analysis</li><li class="chip">Mathematical modeling</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>&copy; <span id="year">2026</span> Xinyi Li</span>
+      <span>Hand-built with HTML, CSS and JavaScript. Hosted on GitHub Pages.</span>
+    </div>
+  </footer>
+
+  <nav class="pillnav" aria-label="Sections on this page"><div class="pillnav__track"></div></nav>
 </body>
 </html>
